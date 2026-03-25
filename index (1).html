@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mecart — Modular Soundproof Studios: 10 Advantages Over Traditional Construction</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--blu:#6BA4D6;--blu-d:#5A8FBE;--blk:#0B0B0B;--lbg:#F2F1EE;--sla:#8B9DB5;--xlb:#F7F7F5;--txt:#3D3D3D;--bdr:#D8D5D0;--ibg:#E6EEF6;--wht:#FFF;--f:'Inter',sans-serif;--fd:'DM Serif Display',serif;--cw:680px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--f);color:var(--txt);font-size:17px;line-height:1.8;background:var(--wht);-webkit-font-smoothing:antialiased}
+::selection{background:var(--ibg);color:var(--blk)}
+
+/* Progress */
+#prog{position:fixed;top:0;left:0;height:2px;background:var(--blu);width:0%;z-index:9999;transition:width .08s linear}
+#btt{position:fixed;bottom:28px;right:28px;width:44px;height:44px;border-radius:50%;background:var(--blk);color:#fff;border:none;font-size:18px;cursor:pointer;z-index:999;opacity:0;transition:opacity .3s,transform .2s;box-shadow:0 4px 20px rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center}
+#btt.v{opacity:1}#btt:hover{transform:translateY(-2px)}
+
+/* Layout */
+.wrap{max-width:var(--cw);margin:0 auto;padding:0 24px}
+.bc{font-size:12px;color:var(--sla);padding:24px 0 16px;letter-spacing:.5px}.bc a{color:var(--sla);text-decoration:none}.bc a:hover{color:var(--blu)}.bc span{margin:0 5px;opacity:.5}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:3px;color:var(--blu);text-transform:uppercase;margin-bottom:16px;padding:6px 14px;background:var(--ibg);border-radius:20px}
+h1{font-family:var(--fd);font-size:46px;color:var(--blk);line-height:1.12;margin-bottom:20px;letter-spacing:-.5px}
+.sub{font-size:19px;color:var(--sla);line-height:1.6;margin-bottom:20px;max-width:580px}
+.mb{display:flex;flex-wrap:wrap;align-items:center;gap:12px;font-size:13px;color:var(--sla);margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid var(--bdr)}
+.mb .sep{opacity:.4}
+
+/* Hero */
+.hero-img{width:calc(100% + 120px);margin-left:-60px;border-radius:16px;margin-bottom:48px;display:block;object-fit:cover;max-height:440px;box-shadow:0 8px 40px rgba(0,0,0,.08)}
+
+/* Article images */
+.art-img{width:100%;border-radius:12px;margin:20px 0 28px;display:block;object-fit:cover;max-height:380px;box-shadow:0 2px 20px rgba(0,0,0,.05)}
+
+/* Quick answer */
+.qa{font-size:18px;line-height:1.8;margin-bottom:32px}
+.qa strong{color:var(--blk)}
+
+/* TL;DR */
+.tldr{background:var(--xlb);border-radius:16px;padding:32px 36px;margin-bottom:48px;border:1px solid var(--bdr)}
+.tldr .lb{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--blu);margin-bottom:20px;text-transform:uppercase}
+.tldr ul{list-style:none;padding:0}.tldr li{padding:8px 0 8px 24px;position:relative;font-size:16px;line-height:1.65;color:var(--txt)}
+.tldr li::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--blu);position:absolute;left:0;top:16px}
+.tldr li strong{color:var(--blk)}
+
+/* Wynter-style TOC */
+.toc{margin-bottom:56px;padding:32px 0;border-top:1px solid var(--bdr);border-bottom:1px solid var(--bdr)}
+.toc .lb{font-size:11px;font-weight:700;letter-spacing:3px;color:var(--sla);margin-bottom:20px;text-transform:uppercase}
+.toc a{display:flex;align-items:baseline;gap:16px;padding:10px 0;color:var(--txt);text-decoration:none;font-size:16px;font-weight:500;transition:color .2s;border-bottom:1px solid rgba(0,0,0,.04)}
+.toc a:last-child{border-bottom:none}
+.toc a:hover{color:var(--blu)}
+.toc a .num{font-family:var(--fd);font-size:20px;color:var(--blu);min-width:32px;font-weight:400;letter-spacing:-1px}
+.toc a:hover .num{color:var(--blu)}
+
+/* Section headers */
+h2{font-family:var(--fd);font-size:30px;color:var(--blk);line-height:1.2;margin:72px 0 8px;padding-top:32px;border-top:1px solid var(--bdr);scroll-margin-top:48px;letter-spacing:-.3px}
+h2 .sn{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+h2 .sn .n{font-family:var(--fd);font-size:64px;font-weight:400;color:var(--blu);line-height:1;letter-spacing:-2px;position:relative}
+h2 .sn .n::after{content:'';position:absolute;bottom:4px;left:0;right:0;height:8px;background:var(--ibg);border-radius:4px;z-index:-1}
+h2 .sn .lab{font-family:var(--f);font-size:12px;font-weight:700;letter-spacing:3px;color:var(--sla);text-transform:uppercase}
+
+/* Wynter-style stat callout */
+.stat-call{font-family:var(--fd);font-size:24px;color:var(--blk);line-height:1.4;margin:20px 0 24px;padding-left:20px;border-left:3px solid var(--blu);letter-spacing:-.2px}
+.stat-call span{color:var(--blu);background:var(--ibg);padding:2px 8px;border-radius:4px;font-weight:400}
+
+/* Axon-style sub-sections */
+h3{font-size:18px;font-weight:700;color:var(--blk);margin:40px 0 16px;text-transform:uppercase;letter-spacing:1.5px;font-family:var(--f)}
+h4{font-size:18px;font-weight:700;color:var(--blk);margin:28px 0 8px;font-family:var(--f)}
+
+/* Body */
+p{margin-bottom:20px}strong{color:var(--blk)}
+ul{padding-left:24px;margin-bottom:20px}li{margin-bottom:6px;padding-left:4px}li::marker{color:var(--blu)}
+.hl{background:linear-gradient(180deg,transparent 55%,rgba(107,164,214,.16) 55%);padding:0 3px;border-radius:2px;font-weight:700;color:var(--blk)}
+
+/* Pull quote — Wynter-inspired minimal */
+.pq{margin:36px 0;padding:28px 0 28px 28px;border-left:3px solid var(--blu);position:relative}
+.pq p{font-family:var(--fd);font-size:21px;line-height:1.5;color:var(--blk);font-style:italic;margin-bottom:8px}
+.pq .ps{font-size:13px;color:var(--sla);font-style:normal;font-weight:600;letter-spacing:.5px}
+
+/* DYK box */
+.dyk{background:var(--xlb);border-radius:12px;padding:24px 28px;margin:28px 0;font-size:15px;border:1px solid var(--bdr)}.dyk .lb{font-size:10px;font-weight:700;letter-spacing:2.5px;color:var(--blu);margin-bottom:6px;text-transform:uppercase}
+
+/* CTA banner — Axon Garside dark */
+.cta-b{background:var(--blk);padding:44px 40px;border-radius:16px;margin:56px 0;text-align:center}
+.cta-b h4{color:#fff;font-family:var(--fd);font-size:24px;margin:0 0 8px;letter-spacing:-.2px}
+.cta-b p{color:rgba(255,255,255,.6);font-size:15px;margin-bottom:24px}
+.btn{display:inline-block;padding:14px 36px;background:var(--blu);color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:700;text-decoration:none;cursor:pointer;transition:all .2s;font-family:var(--f);letter-spacing:.3px}.btn:hover{background:var(--blu-d);transform:translateY(-1px);box-shadow:0 4px 12px rgba(107,164,214,.4)}
+.btn-g{background:transparent;border:2px solid rgba(255,255,255,.3);color:#fff;padding:12px 28px}.btn-g:hover{border-color:var(--blu);background:var(--blu)}
+.sub-l{display:block;margin-top:12px;color:var(--sla);font-size:13px;text-decoration:none}.sub-l:hover{color:var(--blu)}
+
+/* Comparison table */
+.cmp{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;border-radius:12px;overflow:hidden;border:1px solid var(--bdr)}
+.cmp thead th{background:var(--blk);color:#fff;padding:14px 16px;text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:1.5px;font-weight:700}
+.cmp tbody td{padding:14px 16px;border-bottom:1px solid var(--bdr)}.cmp tbody tr:nth-child(even){background:var(--xlb)}.cmp tbody tr:hover{background:var(--ibg);transition:background .15s}.cmp td:first-child{font-weight:600;color:var(--blk)}
+.cmp td:nth-child(2){color:var(--blu);font-weight:600}
+
+/* FAQ */
+.fi{border-bottom:1px solid var(--bdr)}.fq{padding:20px 0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-size:17px;font-weight:600;color:var(--blk);min-height:56px;transition:color .2s}
+.fq:hover{color:var(--blu)}.fq .fic{font-size:22px;color:var(--blu);transition:transform .3s;flex-shrink:0;margin-left:16px;font-weight:300}.fi.open .fq .fic{transform:rotate(45deg)}
+.fa{max-height:0;overflow:hidden;transition:max-height .3s;font-size:16px;line-height:1.7}.fi.open .fa{max-height:300px}.fai{padding:0 0 24px}
+
+/* Dual CTA */
+.dcta{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:16px;overflow:hidden;margin:56px 0}
+.dcta .ch{padding:40px 28px;text-align:center}.dcta .ch:first-child{background:var(--blk)}.dcta .ch:last-child{background:var(--xlb);border:1px solid var(--bdr);border-left:none;border-radius:0 16px 16px 0}
+.dcta .ch:first-child{border-radius:16px 0 0 16px}
+.dcta h4{font-family:var(--fd);font-size:20px;margin:0 0 8px;letter-spacing:-.2px}.dcta .ch:first-child h4{color:#fff}.dcta .ch:last-child h4{color:var(--blk)}
+.dcta p{font-size:14px;margin-bottom:16px}.dcta .ch:first-child p{color:rgba(255,255,255,.6)}.dcta .ch:last-child p{color:var(--txt)}
+
+/* Sources */
+.src{margin:48px 0;padding-top:28px;border-top:1px solid var(--bdr)}.src h4{font-size:13px;color:var(--blk);margin-bottom:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}.src ol{font-size:13px;color:var(--sla);line-height:2.2;padding-left:20px}.src a{color:var(--blu);text-decoration:none}.src a:hover{text-decoration:underline}
+
+/* Author */
+.ab{display:flex;gap:20px;padding:24px;margin:48px 0;background:var(--xlb);border-radius:16px;border:1px solid var(--bdr);align-items:center}
+.ab .av{width:56px;height:56px;border-radius:50%;background:var(--ibg);flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--sla);font-size:22px}
+.ab .nm{font-size:16px;font-weight:700;color:var(--blk);margin-bottom:2px}.ab .ds{font-size:13px;line-height:1.5;color:var(--sla)}
+.ab .lb2{font-size:10px;text-transform:uppercase;letter-spacing:2px;color:var(--sla);margin-bottom:4px}
+
+/* Scroll reveal */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}.rv.vis{opacity:1;transform:translateY(0)}
+
+@media(max-width:767px){h1{font-size:32px}.hero-img{width:100%;margin-left:0}.stat-call{font-size:20px}.cta-b{padding:32px 20px}.dcta{grid-template-columns:1fr}.dcta .ch:first-child{border-radius:16px 16px 0 0}.dcta .ch:last-child{border-radius:0 0 16px 16px;border-left:1px solid var(--bdr)}.pq{padding:20px 0 20px 20px}.pq p{font-size:19px}h2{font-size:26px}.ab{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<button id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<div class="wrap">
+  <div class="bc"><a href="#">Home</a><span>›</span><a href="#">Blog</a><span>›</span><a href="#">Studios</a><span>›</span>Modular Soundproof Studios</div>
+  <span class="tag">Studios & Sound Booths</span>
+  <h1>Modular Soundproof Studios: 10 Advantages Over Traditional Construction</h1>
+  <p class="sub">Why factory-built, relocatable studios are replacing drywall construction for recording, broadcast, and post-production.</p>
+  <div class="mb"><span>By <strong>Mecart Engineering Team</strong></span><span class="sep">·</span><span>Updated March 2025</span><span class="sep">·</span><span>12 min read</span></div>
+
+  <img class="hero-img" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-10.png" alt="Professional modular soundproof studio interior by Mecart">
+
+  <p class="qa"><strong>Modular soundproof studios are factory-built, relocatable rooms engineered for professional-grade sound isolation.</strong> They can be <span class="hl">disassembled and moved</span>, remain your property in leased spaces, install in <span class="hl">2-5 days</span>, and deliver lab-tested performance from STC 35 to STC 52+, with zero construction waste on site.</p>
+
+  <div class="tldr rv">
+    <div class="lb">Key Takeaways</div>
+    <ul>
+      <li><strong>Relocatable assets you own 100%</strong>, even in leased commercial spaces. Move them when your lease ends.</li>
+      <li><strong>Install in 2-5 days</strong>, not 4-8 weeks. Zero debris, dust, or waste on site.</li>
+      <li><strong>Lab-tested STC 35 to STC 52+</strong> sound isolation, guaranteed in writing per ASTM standards.</li>
+      <li><strong>Expandable and reconfigurable</strong> without demolition. Add rooms, change layouts, repurpose.</li>
+      <li><strong>Potential accelerated depreciation</strong> as personal property vs. 39-year building improvement schedule.</li>
+    </ul>
+  </div>
+
+  <!-- Wynter-style numbered TOC -->
+  <div class="toc">
+    <div class="lb">Table of Contents</div>
+    <a href="#s1"><span class="num">01</span>Portability: Take Your Studio When You Move</a>
+    <a href="#s2"><span class="num">02</span>Ownership: Your Studio Is a Financial Asset</a>
+    <a href="#s3"><span class="num">03</span>Clean Installation: No Debris, No Waste</a>
+    <a href="#s4"><span class="num">04</span>Acoustic Performance: Lab-Tested Sound Isolation</a>
+    <a href="#s5"><span class="num">05</span>Acoustic Doors & Windows: STC 35 to STC 52+</a>
+    <a href="#s6"><span class="num">06</span>Integrated Acoustic Treatment</a>
+    <a href="#s7"><span class="num">07</span>50 Years of Acoustic Engineering Expertise</a>
+    <a href="#s8"><span class="num">08</span>Flexible, Expandable, Adaptable Design</a>
+    <a href="#s9"><span class="num">09</span>Potential Tax Advantages</a>
+    <a href="#s10"><span class="num">10</span>Eco-Friendly: Less Waste, Lower Footprint</a>
+  </div>
+
+  <!-- ═══ 01. PORTABILITY ═══ -->
+  <h2 id="s1"><span class="sn"><span class="n">01</span><span class="lab">Portability</span></span>Take Your Studio When You Move</h2>
+  <div class="stat-call rv">Modular studios can be <span>fully disassembled and relocated</span> to a new building using Mecart's proprietary Cam Lock panel system.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-7.png" alt="Modular recording studio with Cam Lock panel system that can be disassembled and relocated">
+  <p>If you're a tenant on a commercial lease and your business outgrows the space or the lease ends, your studio comes with you. The entire structure can be taken apart, transported, and reassembled at a new site without damage to acoustic seals or panel integrity.</p>
+  <p>This is impossible with traditional drywall construction. A built-in studio stays with the building when you leave. You lose the investment entirely.</p>
+  <h3>Why This Matters</h3>
+  <h4>Zero Sunk Cost When You Relocate</h4>
+  <p>The average commercial lease runs 3-5 years. If your business grows faster than expected or your lease terms change, a traditional studio becomes a write-off. A modular studio moves with you. Your capital investment stays on your balance sheet, not embedded in your landlord's walls.</p>
+  <h4>Proven Cam Lock Technology</h4>
+  <p>Mecart's Cam Lock system is a patented panel connection method used across thousands of modular installations. Panels disconnect without tools, transport flat, and reconnect with the same acoustic seal integrity as the original installation.</p>
+  <div class="pq rv"><p>I can't believe we are moving already. It's a good thing we can take our studios with us. Purchasing MECART studios was one of the smartest things I ever did.</p><span class="ps">Executive Producer, Attraction Images</span></div>
+
+  <!-- ═══ 02. OWNERSHIP ═══ -->
+  <h2 id="s2"><span class="sn"><span class="n">02</span><span class="lab">Ownership</span></span>Your Studio Is a Financial Asset</h2>
+  <div class="stat-call rv">A modular studio is <span>personal property you own outright</span>, not a building improvement that belongs to the landlord.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-8.png" alt="Modular soundproof studio as a relocatable financial asset">
+  <p>If you build a traditional studio in a leased space using drywall and permanent construction, that studio legally becomes part of the building. You don't own it. You can't sell it, rent it, or take it with you.</p>
+  <p>A modular studio is different. It's a <span class="hl">standalone asset on your balance sheet</span>. You can sell it to another studio, lease it, relocate it, or include it in a business valuation.</p>
+  <h3>Why This Matters</h3>
+  <h4>Personal Property vs. Real Property</h4>
+  <p>Modular structures are classified as personal property (equipment), not real property (building improvements). This affects ownership rights, depreciation schedules, and resale value. A traditional studio built into a leased space has zero resale value when your lease ends.</p>
+  <h4>Revenue Potential</h4>
+  <p>Because you own the studio outright, you can generate revenue beyond your own use. Lease recording time. Rent the booth to a podcast network. Sell the unit when you upgrade. These options don't exist with drywall construction.</p>
+
+  <!-- ═══ 03. CLEAN INSTALL ═══ -->
+  <h2 id="s3"><span class="sn"><span class="n">03</span><span class="lab">Clean Installation</span></span>No Debris, No Dust, No Waste</h2>
+  <div class="stat-call rv">On-site installation takes <span>2 to 5 days</span>, compared to 4-8 weeks for traditional construction. Zero debris.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-9.png" alt="Clean modular studio installation with prefabricated panels">
+  <p>Panels are manufactured in Mecart's ISO 9001-certified factory, then shipped and assembled on site. There's no cutting, sanding, painting, or drywalling in your space. No dust on your equipment. No debris in your hallways.</p>
+  <p><strong>Modular installation is an assembly process, not a construction process.</strong> Panels arrive pre-finished, pre-wired, and ready to connect.</p>
+  <h3>Why This Matters</h3>
+  <h4>2-5 Days vs. 4-8 Weeks</h4>
+  <p>The majority of manufacturing happens off-site in Mecart's factory, running in parallel with your site preparation. Your downtime is measured in days, not months.</p>
+  <h4>No Disruption to Existing Operations</h4>
+  <p>If you're adding a studio to an existing office or production house, modular panels arrive pre-finished and ready to connect. Your existing operations continue uninterrupted while the studio is assembled.</p>
+
+  <!-- CTA BANNER -->
+  <div class="cta-b rv">
+    <h4>Planning a Studio Project?</h4>
+    <p>Our team walks you through the modular process from design to installation. No obligation.</p>
+    <a href="#" class="btn">Talk to an Expert</a>
+  </div>
+
+  <!-- ═══ 04. ACOUSTIC PERFORMANCE ═══ -->
+  <h2 id="s4"><span class="sn"><span class="n">04</span><span class="lab">Acoustic Performance</span></span>Lab-Tested, Guaranteed Sound Isolation</h2>
+  <div class="stat-call rv">Every Mecart studio delivers <span>STC 35, STC 45, or STC 52+</span> isolation, tested per ASTM E90/E413 and guaranteed in writing.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-10.png" alt="Mecart modular recording studio interior with acoustic panel finish">
+  <p>Traditional construction acoustics depend entirely on the contractor's execution. A single gap in the drywall, a poorly sealed electrical box, or an air leak around a door frame can compromise the entire room. Mecart's panels are engineered under controlled factory conditions. Every joint, seal, and connection point is designed for acoustic integrity.</p>
+  <h3>Why This Matters</h3>
+  <h4>Factory Consistency vs. Field Variability</h4>
+  <p>A factory-controlled environment eliminates humidity, temperature, material inconsistency, and human error. Mecart's ISO 9001-certified process ensures every panel meets spec. The studio you receive performs identically to the one that was lab-tested.</p>
+  <h4>Guaranteed, Not Estimated</h4>
+  <p>With traditional construction, you get what the contractor delivers on the day. No lab test, no guarantee, no recourse if the room underperforms. With Mecart, the STC rating is measured in an accredited laboratory and guaranteed in writing.</p>
+
+  <!-- ═══ 05. DOORS & WINDOWS ═══ -->
+  <h2 id="s5"><span class="sn"><span class="n">05</span><span class="lab">Doors & Windows</span></span>STC 35 to STC 52+</h2>
+  <div class="stat-call rv">Doors are the weakest point in any soundproof room. Mecart manufactures its own, with ratings from <span>STC 35 to STC 52+</span>.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-11.png" alt="Mecart acoustic studio door with double seal design">
+  <p>A studio with STC 45 walls but an STC 25 door effectively has STC 25 isolation. The door dictates performance. Options range from <strong>4-inch to 12-inch thick acoustic doors</strong> with double to quadruple seal designs. For extreme isolation, double-door vestibule configurations eliminate virtually all sound flanking.</p>
+  <h3>Why This Matters</h3>
+  <h4>In-House Manufacturing = Matched Performance</h4>
+  <p>Most vendors source doors from third parties, creating a weak link. Mecart designs, engineers, and manufactures its own doors and windows, specifically for its panel system. Matched STC performance across the entire envelope.</p>
+  <h4>Laboratory-Tested, Not Estimated</h4>
+  <p>Every door and window configuration has been tested in an accredited acoustic laboratory. The ratings are measured, not interpolated from similar products.</p>
+  <div class="pq rv"><p>We have six MECART rooms for sound mixing and recording. We've also installed MECART doors on three studios in another facility. Reliable products, simple solutions.</p><span class="ps">Studio Client</span></div>
+
+  <!-- ═══ 06. ACOUSTIC TREATMENT ═══ -->
+  <h2 id="s6"><span class="sn"><span class="n">06</span><span class="lab">Acoustic Treatment</span></span>Isolation + Treatment from One Vendor</h2>
+  <div class="stat-call rv">Mecart handles both <span>sound isolation and interior acoustic treatment</span>. One vendor, one responsibility, one guarantee.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-12.png" alt="Mecart perforated metal sound-absorbing panels">
+  <p>Sound isolation (keeping sound out) and acoustic treatment (controlling sound inside) are two different disciplines. Most modular vendors handle only isolation. Mecart handles both, using <strong>perforated metal panels with insulating wool</strong> to control reverberation, flutter echo, and standing waves.</p>
+  <h3>Why This Matters</h3>
+  <h4>Single Point of Accountability</h4>
+  <p>When isolation and treatment come from different vendors, finger-pointing is inevitable if the room underperforms. With Mecart handling both, there's one entity responsible. If the room doesn't meet spec, Mecart owns it.</p>
+  <h4>Engineered for Your Specific Room</h4>
+  <p>Treatment is designed for your room's dimensions and intended use. A voice-over booth needs different absorption than a mixing room. Mecart's acousticians engineer it based on geometry and workflow, not off-the-shelf foam.</p>
+
+  <!-- CTA BANNER -->
+  <div class="cta-b rv">
+    <h4>Need a Studio That Sounds Right from Day One?</h4>
+    <p>Our acousticians design isolation and treatment together, so your room performs the moment you walk in.</p>
+    <a href="#" class="btn">Discuss Your Project</a>
+    <a href="#" class="sub-l">or download the studio brochure →</a>
+  </div>
+
+  <!-- ═══ 07. EXPERTISE ═══ -->
+  <h2 id="s7"><span class="sn"><span class="n">07</span><span class="lab">Engineering Expertise</span></span>50 Years, 4,500+ Projects</h2>
+  <div class="stat-call rv">Mecart has been engineering acoustic environments since 1974. That's <span>50+ years</span> and <span>4,500+ completed projects</span> across North America.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-13.png" alt="Mecart acoustic engineering expertise">
+  <p>This isn't a startup experimenting with soundproofing. Every project is supported by acoustic engineers, structural engineers, and project managers who have designed rooms for recording studios, broadcast facilities, post-production houses, video game studios, podcast networks, and research labs.</p>
+  <h3>Why This Matters</h3>
+  <h4>In-House Acousticians, Not Salespeople</h4>
+  <p>You're talking to engineers who have solved your exact problem before, not a salesperson reading from a spec sheet.</p>
+  <h4>Pattern Recognition Built Over Decades</h4>
+  <p>After 4,500 projects, Mecart's team has encountered virtually every acoustic challenge, site constraint, and design requirement. This translates into faster timelines, fewer surprises, and solutions that work the first time.</p>
+
+  <!-- ═══ 08. FLEXIBLE DESIGN ═══ -->
+  <h2 id="s8"><span class="sn"><span class="n">08</span><span class="lab">Flexible Design</span></span>Expandable, Reconfigurable, Adaptable</h2>
+  <div class="stat-call rv">Modular studios can be <span>reconfigured, expanded, or repurposed</span> without demolition. Add rooms, change layouts, adapt to new workflows.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-14.png" alt="Flexible expandable modular studio design">
+  <ul>
+    <li><strong>Flexible:</strong> Custom dimensions, layouts, and configurations for your specific needs</li>
+    <li><strong>Expandable:</strong> Add rooms or enlarge existing ones by adding panel sections</li>
+    <li><strong>Adaptable:</strong> Repurpose a recording booth into an edit suite, or reconfigure a layout entirely</li>
+  </ul>
+  <h3>Why This Matters</h3>
+  <h4>Future-Proof Your Investment</h4>
+  <p>Podcasting didn't exist 15 years ago. Spatial audio wasn't a commercial requirement 5 years ago. A modular studio adapts to whatever the next format demands without rebuilding from scratch.</p>
+  <h4>Days to Reconfigure, Not Weeks to Demolish</h4>
+  <p>Traditional changes mean demolition, dust, and weeks of downtime. Modular reconfiguration takes days. Panels are removed, repositioned, and reconnected using the same Cam Lock system.</p>
+
+  <!-- ═══ 09. TAX ADVANTAGES ═══ -->
+  <h2 id="s9"><span class="sn"><span class="n">09</span><span class="lab">Tax Advantages</span></span>Potential Accelerated Depreciation</h2>
+  <div class="stat-call rv">Modular studios may qualify for <span>accelerated depreciation</span> as personal property, vs. 39-year schedules for traditional building improvements.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-15.png" alt="Modular studio tax advantages">
+  <p>Structures that can be relocated, sold, or leased independently may qualify for shorter depreciation schedules. The exact classification depends on your jurisdiction and asset usage. <strong>Consult your tax advisor.</strong></p>
+  <h3>Why This Matters</h3>
+  <h4>5-7 Years vs. 39 Years</h4>
+  <p>If your modular studio qualifies for accelerated depreciation, you could write off the cost in 5-7 years instead of 39. The tax savings can significantly reduce your effective cost of ownership.</p>
+  <h4>Section 179 Potential</h4>
+  <p>In some cases, modular studios may qualify for Section 179 deduction, allowing full deduction in the year of acquisition. The question worth asking your accountant: "Can our modular studio qualify?" The answer could change your budget math entirely.</p>
+
+  <!-- ═══ 10. ECO-FRIENDLY ═══ -->
+  <h2 id="s10"><span class="sn"><span class="n">10</span><span class="lab">Eco-Friendly</span></span>Less Waste, Lower Environmental Footprint</h2>
+  <div class="stat-call rv">The building industry consumes <span>50% of steel production</span> and <span>40-50% of energy consumption</span> in life cycles. Modular construction reduces this impact.</div>
+  <img class="art-img rv" src="https://mecart.com/wp-content/uploads/2022/09/MicrosoftTeams-image-16.png" alt="Eco-friendly modular studio construction">
+  <ul>
+    <li><strong>Less material waste:</strong> Factory precision vs. on-site cutting</li>
+    <li><strong>Less pollution:</strong> No paint fumes, sanding dust, or adhesive off-gassing on site</li>
+    <li><strong>Reusable structure:</strong> Relocate or sell instead of demolish</li>
+    <li><strong>Recyclable materials:</strong> Steel and metal panels are fully recyclable</li>
+  </ul>
+  <h3>Why This Matters</h3>
+  <h4>The Building Industry's Carbon Problem</h4>
+  <p>The International Energy Agency reports that buildings consume over 50% of steel production and 40-50% of overall energy in their life cycles. Modular construction eliminates on-site waste and enables material reuse across multiple installations.</p>
+  <h4>Reuse Over Demolition</h4>
+  <p>A traditional studio at end-of-life goes to the landfill. A modular studio gets disassembled and reinstalled, sold, or recycled. The lifecycle is fundamentally different.</p>
+
+  <!-- ═══ COMPARISON TABLE ═══ -->
+  <h2 id="scmp" style="scroll-margin-top:48px"><span class="sn"><span class="n" style="font-size:48px">vs</span><span class="lab">Comparison</span></span>Modular vs. Traditional: The Full Picture</h2>
+  <table class="cmp rv">
+    <thead><tr><th>Factor</th><th>Modular (Prefab)</th><th>Traditional (Drywall)</th></tr></thead>
+    <tbody>
+      <tr><td>Installation Time</td><td>2-5 days</td><td>4-8 weeks</td></tr>
+      <tr><td>Ownership (Leased)</td><td>You own it 100%</td><td>Landlord's property</td></tr>
+      <tr><td>Relocatable</td><td>Yes (Cam Lock)</td><td>No (permanent)</td></tr>
+      <tr><td>Acoustic Ratings</td><td>STC 35 to STC 52+</td><td>Variable, rarely tested</td></tr>
+      <tr><td>Performance Guarantee</td><td>Lab-tested, written</td><td>None</td></tr>
+      <tr><td>On-Site Debris</td><td>None</td><td>Significant</td></tr>
+      <tr><td>Expandable</td><td>Yes (add panels)</td><td>Demolition required</td></tr>
+      <tr><td>Resale Value</td><td>Retains value</td><td>Zero</td></tr>
+      <tr><td>Depreciation</td><td>May qualify accelerated</td><td>39-year schedule</td></tr>
+      <tr><td>Environmental</td><td>Low waste, reusable</td><td>High waste</td></tr>
+    </tbody>
+  </table>
+
+  <!-- ═══ FAQ ═══ -->
+  <h2 id="sfaq" style="scroll-margin-top:48px"><span class="sn"><span class="n" style="font-size:48px">?</span><span class="lab">FAQ</span></span>Modular Soundproof Studios</h2>
+  <div class="fi"><div class="fq" onclick="tF(this)">How much sound isolation do modular studios provide?<span class="fic">+</span></div><div class="fa"><div class="fai"><strong>STC 35 to STC 52+</strong>, depending on panel thickness and door configuration. All ratings are laboratory-tested per ASTM E90/E413 and guaranteed in writing.</div></div></div>
+  <div class="fi"><div class="fq" onclick="tF(this)">Can a modular studio be moved?<span class="fic">+</span></div><div class="fa"><div class="fai"><strong>Yes.</strong> Mecart's Cam Lock panel system allows full disassembly, transport, and reassembly at a new site without compromising acoustic integrity.</div></div></div>
+  <div class="fi"><div class="fq" onclick="tF(this)">How long does installation take?<span class="fic">+</span></div><div class="fa"><div class="fai"><strong>2 to 5 days on site.</strong> Manufacturing runs in parallel off-site. Total project time is significantly shorter than traditional construction.</div></div></div>
+  <div class="fi"><div class="fq" onclick="tF(this)">Do I own the studio if I'm leasing the building?<span class="fic">+</span></div><div class="fa"><div class="fai"><strong>Yes.</strong> A modular studio is classified as personal property (equipment), not a building improvement. You own it regardless of your lease.</div></div></div>
+  <div class="fi"><div class="fq" onclick="tF(this)">What's the difference between sound isolation and acoustic treatment?<span class="fic">+</span></div><div class="fa"><div class="fai"><strong>Isolation (STC) blocks noise from entering or leaving.</strong> Treatment controls sound behavior inside (reverberation, echo). Mecart provides both as an integrated service.</div></div></div>
+  <div class="fi"><div class="fq" onclick="tF(this)">What types of studios can be built?<span class="fic">+</span></div><div class="fa"><div class="fai"><strong>Recording studios, podcast booths, broadcast studios, post-production suites, video game audio, mixing rooms, mastering rooms, voice-over booths, and research labs.</strong></div></div></div>
+
+  <!-- SOURCES -->
+  <div class="src">
+    <h4>Sources & References</h4>
+    <ol>
+      <li>International Energy Agency — Sustainable Performance of Buildings.</li>
+      <li>IRS Publication 946 — How to Depreciate Property.</li>
+      <li>Mecart — Lab-tested acoustic data per <a href="#">ASTM E90</a> / <a href="#">ASTM E413</a>.</li>
+    </ol>
+  </div>
+
+  <!-- DUAL CTA -->
+  <div class="dcta rv">
+    <div class="ch"><h4>Ready to design your studio?</h4><p>Talk to an acoustician about a custom solution.</p><a href="#" class="btn">Request a Quote</a></div>
+    <div class="ch"><h4>Not sure where to start?</h4><p>Download our brochure for specs and examples.</p><a href="#" class="btn btn-g" style="color:var(--blu);border-color:var(--blu)">Download Brochure</a></div>
+  </div>
+
+  <!-- AUTHOR -->
+  <div class="ab rv"><div class="av">👤</div><div><div class="lb2">About the Author</div><div class="nm">Mecart Engineering Team</div><div class="ds">Engineering acoustic and modular solutions since 1974. Over 4,500 projects across North America.</div></div></div>
+</div>
+
+<script>
+const pb=document.getElementById('prog'),w=document.querySelector('.wrap');
+function uP(){if(!w)return;const r=w.getBoundingClientRect(),h=w.scrollHeight,s=Math.max(0,-r.top);pb.style.width=Math.min(100,(s/(h-innerHeight))*100)+'%'}
+const bt=document.getElementById('btt');
+addEventListener('scroll',()=>{uP();bt.classList.toggle('v',scrollY>innerHeight)},{passive:true});
+function tF(e){const i=e.parentElement,o=i.classList.contains('open');document.querySelectorAll('.fi').forEach(x=>{x.classList.remove('open');x.querySelector('.fa').style.maxHeight='0'});if(!o){i.classList.add('open');i.querySelector('.fa').style.maxHeight=i.querySelector('.fa').scrollHeight+'px'}}
+document.querySelectorAll('.rv').forEach(r=>{new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('vis')})},{threshold:.1}).observe(r)});
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth'})}})});
+</script>
+</body></html>
